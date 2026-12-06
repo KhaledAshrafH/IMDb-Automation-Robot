@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="IMDb Automation Robot cover" width="100%" />
+<img src="assets/IMDb-Automation-Robot-cover-modified.png" alt="IMDb Automation Robot cover" width="100%" />
 
 # IMDb Automation Robot
 
